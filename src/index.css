@@ -1,0 +1,65 @@
+@import "normalize.css";
+
+/* globals.css (или index.css) */
+:root {
+  --bg: #f6f7fb;
+  --surface: #ffffff;
+  --text: #0f1222;
+  --muted: #6b7280;
+
+  --primary: #58D58D;
+  /* твой “брендовый” зелёный */
+  --accent: #7c3aed;
+  /* фиолетовый для космического акцента */
+  --danger: #ef4444;
+  --success: #22c55e;
+  --border: #e5e7eb;
+  --shadow: 0 6px 18px rgba(0, 0, 0, .12);
+}
+
+/* Тёмная тема (по желанию) */
+[data-theme="dark"] {
+  --bg: #0b1020;
+  --surface: #11172a;
+  --text: #e8ecff;
+  --muted: #9aa3b2;
+
+  --primary: #58D58D;
+  --accent: #a78bfa;
+  --danger: #f87171;
+  --success: #34d399;
+  --border: #1f2937;
+  --shadow: 0 10px 24px rgba(0, 0, 0, .35);
+}
+
+/* Базовые утилиты (по желанию) */
+body {
+  background: var(--bg);
+  color: var(--text);
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+}
+
+.link {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.link:hover {
+  text-decoration: underline;
+}
+
+.badge {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--accent) 18%, transparent);
+  color: var(--accent);
+  font-weight: 600;
+  font-size: .75rem;
+}

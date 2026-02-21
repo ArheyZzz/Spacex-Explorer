@@ -1,0 +1,40 @@
+.footer {
+    position: fixed;
+    /* всегда внизу */
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: var(--surface);
+    padding: 16px 0;
+    text-align: center;
+    font-weight: 600;
+    color: var(--text);
+    box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.1);
+    z-index: 10;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    column-gap: 6px;
+    flex-wrap: wrap;
+}
+
+.footer-symbol {
+    color: var(--danger);
+    text-shadow: 1px 1px 1px var(--text);
+    font-size: 20px;
+    font-weight: 900;
+}
+
+.footer a {
+    text-decoration: none;
+    color: var(--success);
+    text-shadow: 1px 1px 1px var(--text);
+    transition: color 0.2s ease;
+}
+
+.footer a:hover {
+    color: var(--accent);
+}
